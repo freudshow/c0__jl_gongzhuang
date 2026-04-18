@@ -1,0 +1,42 @@
+{
+  "IsGpsSetTime": 1,
+  "GpsSelect": 0,
+  "timeset": 0,
+  "GpsDataItemList": [
+    {
+      "linkno": 9,
+      "devno": 0,
+      "regno": 0,
+      "type": 1,
+      "name": "经度"
+    },
+    {
+      "linkno": 9,
+      "devno": 0,
+      "regno": 1,
+      "type": 1,
+      "name": "纬度"
+    },
+    {
+      "linkno": 9,
+      "devno": 0,
+      "regno": 2,
+      "type": 1,
+      "name": "UTC时间"
+    },
+    {
+      "linkno": 9,
+      "devno": 0,
+      "regno": 3,
+      "type": 1,
+      "name": "日期"
+    },
+    {
+      "linkno": 9,
+      "devno": 0,
+      "regno": 4,
+      "type": 0,
+      "name": "GPS 状态"
+    }
+  ]
+}

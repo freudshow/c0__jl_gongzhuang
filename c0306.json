@@ -1,0 +1,52 @@
+{
+  "RepeatTimes": 5,
+  "IntervalTimeMs": 2000,
+  "FE_Count": 4,
+  "isBroadcast_Time": 1,
+  "Broadcast_Time": "T00:00:00.000",
+  "DveConfig": [
+    {
+      "DveID": 0,
+      "DveIsValid": "Y",
+      "DveAddr": [
+        "20",
+        "23",
+        "04",
+        "03",
+        "08",
+        "37"
+      ],
+      "DevPort": null,
+      "DevDescription": null,
+      "DveProtocl": 0,
+      "DveModel": "MultiMeter",
+      "Phase": 0
+    }
+  ],
+  "DataConfig": [
+    {
+      "DataName": null,
+      "Desc": "(1)A相电压",
+      "UseBlockData": 0,
+      "IsMultiRouteData": false,
+      "BlockModelList": [],
+      "RouteIdx": 1,
+      "RegNo": 0,
+      "Type": 1,
+      "BlockDataCount": 0,
+      "DataModelName": "电压",
+      "DataID": [
+        "02",
+        "01",
+        "01",
+        "00"
+      ],
+      "CheckEnabled": true,
+      "Format": "XXX.X",
+      "DataLen": 2,
+      "Danwei": "V",
+      "DataRorW": 0,
+      "DveModel": "MultiMeter"
+    }
+  ]
+}
